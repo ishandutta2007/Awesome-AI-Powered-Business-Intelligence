@@ -1,130 +1,85 @@
-# Awesome-AI-Powered-Business-Intelligence
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AI-Powered Business Intelligence Banner" width="100%" />
+</p>
 
-# Awesome AI-Powered Business Intelligence [![Awesome](https://awesome.re)](https://awesome.re)
+# Awesome AI-Powered Business Intelligence 📊🤖
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolets?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+> **Top AI-Powered Business Intelligence (Open-Source & SaaS)** 🌟 Star if you like it! 🌟
 
-Top AI Powered Business Intelligence (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source AI-powered business intelligence (BI) software, Generative BI (GenBI) & natural-language Text-to-SQL platforms, modern self-hosted BI & dashboarding suites, semantic layers & headless BI metrics engines, AI-assisted data notebooks & visualization libraries, and commercial SaaS AI BI platforms.
-
-
-
-## Contents
-
-
-
-- [Open-Source Software](#open-source-software)
-
-  - [Generative BI (GenBI), Natural-Language Analytics & Text-to-SQL Platforms](#generative-bi-genbi-natural-language-analytics--text-to-sql-platforms)
-
-  - [Modern Open-Source BI Suites & Interactive Dashboarding Platforms](#modern-open-source-bi-suites--interactive-dashboarding-platforms)
-
-  - [Headless BI, Semantic Layers & Metrics Governance Engines](#headless-bi-semantic-layers--metrics-governance-engines)
-
-  - [AI Data Notebooks, Spreadsheets & Conversational Data Analysis](#ai-data-notebooks-spreadsheets--conversational-data-analysis)
-
-  - [AI-Assisted Data Visualization & Chart Generation Libraries](#ai-assisted-data-visualization--chart-generation-libraries)
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
-
-
+A comprehensive, curated directory of the best **open-source AI-powered business intelligence (BI)** software, **Generative BI (GenBI)** & natural-language **Text-to-SQL** platforms, modern **self-hosted BI & dashboarding** suites, **semantic layers & headless BI** metrics engines, **AI-assisted data notebooks & visualization libraries**, and **commercial SaaS AI BI platforms**.
 
 ---
 
+## 📑 Contents
 
-
-## Open-Source Software
-
-
-
-### Generative BI (GenBI), Natural-Language Analytics & Text-to-SQL Platforms
-
-
-
-* [Wren AI](https://getwren.ai) - Open-source GenBI SQL agent enabling business teams to ask questions in natural language, model semantic layers, and automatically generate charts, spreadsheets, and executive summaries. ([Source Code](https://github.com))
-
-* [DB-GPT](https://dbgpt.site) - Open-source AI-native data app development framework featuring Generative BI (GBI) visualizations, Text-to-SQL, and multi-agent data analysis. ([Source Code](https://github.com))
-
-* [Vanna.AI](https://vanna.ai) - Open-source Python RAG framework for accurate Text-to-SQL generation across Snowflake, BigQuery, Databricks, Postgres, and DuckDB with built-in chart rendering. ([Source Code](https://github.com))
-
-* [Dataherald](https://dataherald.com) - Open-source natural-language-to-SQL engine built for enterprise question-answering over relational data warehouses. ([Source Code](https://github.com))
-
-* [MindsDB](https://mindsdb.com) - Open-source AI platform for federated data allowing BI teams to connect predictive ML models, LLMs, and vector stores directly to SQL warehouses. ([Source Code](https://github.com))
-
-
-
-### Modern Open-Source BI Suites & Interactive Dashboarding Platforms
-
-
-
-* [Metabase](https://metabase.com) - Leading open-source business intelligence and embedded analytics platform featuring intuitive visual query builders, interactive dashboards, and AI-assisted data exploration. ([Source Code](https://github.com))
-
-* [Apache Superset](https://apache.org) - Enterprise-ready open-source data exploration and visualization platform supporting 40+ chart types, SQL Lab, and semantic datasets. ([Source Code](https://github.com))
-
-* [Lightdash](https://lightdash.com) - Open-source Looker alternative built natively on dbt, transforming dbt models and metrics into self-serve BI dashboards and AI-ready semantic layers. ([Source Code](https://github.com))
-
-* [Redash](https://redash.io) - Popular open-source SQL querying, visualization, and dashboarding platform enabling teams to collaborate on live data queries and alerts. ([Source Code](https://github.com))
-
-* [Evidence](https://evidence.dev) - Open-source code-driven BI framework (BI-as-Code) for building fast, version-controlled data reports using Markdown and SQL. ([Source Code](https://github.com))
-
-* [Grafana](https://grafana.com) - Open-source analytics and interactive visualization web application featuring the `grafana-llm-app` plugin for AI-assisted query authoring and panel summaries. ([Source Code](https://github.com))
-
-
-
-### Headless BI, Semantic Layers & Metrics Governance Engines
-
-
-
-* [Cube (Cube.dev)](https://cube.dev) - Open-source universal semantic layer and headless BI engine providing consistent metric definitions, access control, and caching for AI agents and BI tools. ([Source Code](https://github.com))
-
-* [MetricFlow (dbt Labs)](https://github.com) - Open-source semantic layer engine powering dbt metrics, allowing consistent KPI calculation across SQL warehouses and AI data assistants.
-
-* [Boring Semantic Layer](https://github.com) - Lightweight, open-source Python semantic layer powered by Ibis and DuckDB for LLM-friendly metric querying.
-
-
-
-### AI Data Notebooks, Spreadsheets & Conversational Data Analysis
-
-
-
-* [Marimo](https://marimo.io) - Reactive open-source Python and SQL notebook (Hex/Mode alternative) with built-in AI code generation and interactive web app publishing. ([Source Code](https://github.com))
-
-* [PandasAI](https://pandas-ai.com) - Open-source Python library integrating generative AI with Pandas, Polars, and SQL DataFrames for conversational BI analysis and automated charting. ([Source Code](https://github.com))
-
-* [Quadratic](https://quadratichq.com) - Open-source AI-powered spreadsheet combining Python, SQL, Formulas, and LLMs on an infinite canvas for self-serve BI modeling. ([Source Code](https://github.com))
-
-* [Jupyter AI](https://readthedocs.io) - Official Jupyter extension bringing generative AI magic commands and notebook generation to JupyterLab data workflows. ([Source Code](https://github.com))
-
-
-
-### AI-Assisted Data Visualization & Chart Generation Libraries
-
-
-
-* [Data Formulator (Microsoft)](https://github.com) - Open-source AI-powered data visualization and transformation tool from Microsoft Research combining UI interactions with natural language.
-
-* [LIDA (Microsoft)](https://github.com) - Open-source library for automatic generation of data visualizations, dashboards, and infographics using LLMs.
-
-* [Vizro (McKinsey)](https://readthedocs.io) - Open-source Python toolkit for building modular, high-design data visualization dashboards with AI-assisted layout generation. ([Source Code](https://github.com))
-
-* [Apache ECharts](https://apache.org) - Powerful open-source JavaScript visualization library widely used as the rendering engine behind GenBI and AI charting tools. ([Source Code](https://github.com))
-
-
+- [🚀 Open-Source Software](#-open-source-software)
+  - [🧠 Generative BI (GenBI), Natural-Language Analytics & Text-to-SQL Platforms](#-generative-bi-genbi-natural-language-analytics--text-to-sql-platforms)
+  - [📈 Modern Open-Source BI Suites & Interactive Dashboarding Platforms](#-modern-open-source-bi-suites--interactive-dashboarding-platforms)
+  - [🧱 Headless BI, Semantic Layers & Metrics Governance Engines](#-headless-bi-semantic-layers--metrics-governance-engines)
+  - [📓 AI Data Notebooks, Spreadsheets & Conversational Data Analysis](#-ai-data-notebooks-spreadsheets--conversational-data-analysis)
+  - [🎨 AI-Assisted Data Visualization & Chart Generation Libraries](#-ai-assisted-data-visualization--chart-generation-libraries)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+  - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
 
 ---
 
+## 🚀 Open-Source Software
 
+### 🧠 Generative BI (GenBI), Natural-Language Analytics & Text-to-SQL Platforms
 
-## SaaS / Hosted Platforms
+* [MindsDB](https://mindsdb.com) [![GitHub stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers) - Open-source AI platform for federated data allowing BI teams to connect predictive ML models, LLMs, and vector stores directly to SQL warehouses. ([Source Code](https://github.com/mindsdb/mindsdb))
+* [Vanna.AI](https://vanna.ai) [![GitHub stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers) - Open-source Python RAG framework for accurate Text-to-SQL generation across Snowflake, BigQuery, Databricks, Postgres, and DuckDB with built-in chart rendering. ([Source Code](https://github.com/vanna-ai/vanna))
+* [DB-GPT](https://dbgpt.site) [![GitHub stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social&color=white)](https://github.com/eosphoros-ai/DB-GPT/stargazers) - Open-source AI-native data app development framework featuring Generative BI (GBI) visualizations, Text-to-SQL, and multi-agent data analysis. ([Source Code](https://github.com/eosphoros-ai/DB-GPT))
+* [Wren AI](https://getwren.ai) [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers) - Open-source GenBI SQL agent enabling business teams to ask questions in natural language, model semantic layers, and automatically generate charts, spreadsheets, and executive summaries. ([Source Code](https://github.com/Canner/WrenAI))
+* [SQL Chat](https://sqlchat.ai) [![GitHub stars](https://img.shields.io/github/stars/sqlchat/sqlchat?style=social&color=white)](https://github.com/sqlchat/sqlchat/stargazers) - Open-source chat-based SQL client and natural-language database querying interface powered by LLMs. ([Source Code](https://github.com/sqlchat/sqlchat))
+* [Dataherald](https://dataherald.com) [![GitHub stars](https://img.shields.io/github/stars/Dataherald/dataherald?style=social&color=white)](https://github.com/Dataherald/dataherald/stargazers) - Open-source natural-language-to-SQL engine built for enterprise question-answering over relational data warehouses. ([Source Code](https://github.com/Dataherald/dataherald))
 
-### Sector Overview & Market Dynamics
+### 📈 Modern Open-Source BI Suites & Interactive Dashboarding Platforms
+
+* [Grafana](https://grafana.com) [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) - Open-source analytics and interactive visualization web application featuring the `grafana-llm-app` plugin for AI-assisted query authoring and panel summaries. ([Source Code](https://github.com/grafana/grafana))
+* [Apache Superset](https://superset.apache.org) [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) - Enterprise-ready open-source data exploration and visualization platform supporting 40+ chart types, SQL Lab, and semantic datasets. ([Source Code](https://github.com/apache/superset))
+* [Metabase](https://metabase.com) [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) - Leading open-source business intelligence and embedded analytics platform featuring intuitive visual query builders, interactive dashboards, and AI-assisted data exploration. ([Source Code](https://github.com/metabase/metabase))
+* [Redash](https://redash.io) [![GitHub stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers) - Popular open-source SQL querying, visualization, and dashboarding platform enabling teams to collaborate on live data queries and alerts. ([Source Code](https://github.com/getredash/redash))
+* [Evidence](https://evidence.dev) [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers) - Open-source code-driven BI framework (BI-as-Code) for building fast, version-controlled data reports using Markdown and SQL. ([Source Code](https://github.com/evidence-dev/evidence))
+* [Lightdash](https://lightdash.com) [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers) - Open-source Looker alternative built natively on dbt, transforming dbt models and metrics into self-serve BI dashboards and AI-ready semantic layers. ([Source Code](https://github.com/lightdash/lightdash))
+* [Rill](https://rilldata.com) [![GitHub stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers) - Open-source operational BI tool combining SQL data modeling, DuckDB-powered speed, and conversational/interactive dashboards. ([Source Code](https://github.com/rilldata/rill))
+
+### 🧱 Headless BI, Semantic Layers & Metrics Governance Engines
+
+* [Cube (Cube.dev)](https://cube.dev) [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers) - Open-source universal semantic layer and headless BI engine providing consistent metric definitions, access control, and caching for AI agents and BI tools. ([Source Code](https://github.com/cube-js/cube))
+* [Malloy](https://malloydata.github.io) [![GitHub stars](https://img.shields.io/github/stars/MalloyData/malloy?style=social&color=white)](https://github.com/MalloyData/malloy/stargazers) - Open-source semantic data modeling and query language designed to make complex SQL analytics and AI-assisted data exploration reliable. ([Source Code](https://github.com/MalloyData/malloy))
+* [MetricFlow (dbt Labs)](https://github.com/dbt-labs/metricflow) [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/metricflow?style=social&color=white)](https://github.com/dbt-labs/metricflow/stargazers) - Open-source semantic layer engine powering dbt metrics, allowing consistent KPI calculation across SQL warehouses and AI data assistants. ([Source Code](https://github.com/dbt-labs/metricflow))
+* [Boring Semantic Layer](https://github.com/boringdata/boring-semantic-layer) [![GitHub stars](https://img.shields.io/github/stars/boringdata/boring-semantic-layer?style=social&color=white)](https://github.com/boringdata/boring-semantic-layer/stargazers) - Lightweight, open-source Python semantic layer powered by Ibis and DuckDB for LLM-friendly metric querying. ([Source Code](https://github.com/boringdata/boring-semantic-layer))
+
+### 📓 AI Data Notebooks, Spreadsheets & Conversational Data Analysis
+
+* [PandasAI](https://pandas-ai.com) [![GitHub stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai?style=social&color=white)](https://github.com/sinaptik-ai/pandas-ai/stargazers) - Open-source Python library integrating generative AI with Pandas, Polars, and SQL DataFrames for conversational BI analysis and automated charting. ([Source Code](https://github.com/sinaptik-ai/pandas-ai))
+* [Marimo](https://marimo.io) [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers) - Reactive open-source Python and SQL notebook (Hex/Mode alternative) with built-in AI code generation and interactive web app publishing. ([Source Code](https://github.com/marimo-team/marimo))
+* [Jupyter AI](https://jupyter-ai.readthedocs.io) [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyter-ai?style=social&color=white)](https://github.com/jupyterlab/jupyter-ai/stargazers) - Official Jupyter extension bringing generative AI magic commands and notebook generation to JupyterLab data workflows. ([Source Code](https://github.com/jupyterlab/jupyter-ai))
+
+### 🎨 AI-Assisted Data Visualization & Chart Generation Libraries
+
+* [Apache ECharts](https://echarts.apache.org) [![GitHub stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers) - Powerful open-source JavaScript visualization library widely used as the rendering engine behind GenBI and AI charting tools. ([Source Code](https://github.com/apache/echarts))
+* [Data Formulator (Microsoft)](https://github.com/microsoft/data-formulator) [![GitHub stars](https://img.shields.io/github/stars/microsoft/data-formulator?style=social&color=white)](https://github.com/microsoft/data-formulator/stargazers) - Open-source AI-powered data visualization and transformation tool from Microsoft Research combining UI interactions with natural language. ([Source Code](https://github.com/microsoft/data-formulator))
+* [PyGWalker](https://kanaries.net/pygwalker) [![GitHub stars](https://img.shields.io/github/stars/Kanaries/pygwalker?style=social&color=white)](https://github.com/Kanaries/pygwalker/stargazers) - Open-source Python library turning Pandas/Polars DataFrames into an interactive Tableau-style visual exploration UI inside Jupyter and Streamlit. ([Source Code](https://github.com/Kanaries/pygwalker))
+* [Vizro (McKinsey)](https://vizro.readthedocs.io) [![GitHub stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers) - Open-source Python toolkit for building modular, high-design data visualization dashboards with AI-assisted layout generation. ([Source Code](https://github.com/mckinsey/vizro))
+* [LIDA (Microsoft)](https://github.com/microsoft/lida) [![GitHub stars](https://img.shields.io/github/stars/microsoft/lida?style=social&color=white)](https://github.com/microsoft/lida/stargazers) - Open-source library for automatic generation of data visualizations, dashboards, and infographics using LLMs. ([Source Code](https://github.com/microsoft/lida))
+
+---
+
+## ☁️ SaaS / Hosted Platforms
+
+### 📊 Sector Overview & Market Dynamics
 
 The global AI-powered business intelligence market is valued at roughly **$14.3B–$18.6B** (growing at ~30% CAGR) within a broader **$32B–$44B** BI software market. The sector exhibits a **hybrid structure**: heavily **concentrated at the top** among mega-cap cloud and enterprise software incumbents (Microsoft, Salesforce/Tableau, Google), yet **moderately fragmented** at the innovation edge where specialized AI-native, GenBI, and modern data stack startups compete.
 
@@ -152,4 +107,27 @@ The global AI-powered business intelligence market is valued at roughly **$14.3B
 
 
 
-## Contributing
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Powered-Business-Intelligence&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Powered-Business-Intelligence&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI-Powered Business Intelligence**! 🙏 If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your data, analytics, and engineering teams
+- ☕ **[Buy Me a Coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new open-source AI-powered BI tools, Text-to-SQL engines, semantic layers, or SaaS platforms.
+
+## 📄 License
+
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc0.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
